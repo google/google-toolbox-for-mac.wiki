@@ -1,5 +1,5 @@
 
-# Introduction #
+## Introduction ##
 
 Mac OS X supports loading nib files out of language folders to provide a means
 of localization
@@ -9,7 +9,7 @@ the size of the resulting application bundle.  GTM provides some support for
 doing basic runtime localization so developer don't need to maintain copies of
 their nibs for every language.
 
-# `GTMUILocalizer` #
+## `GTMUILocalizer` ##
 
 `GTMUILocalizer` can be used from code or within a nib file to localize string
 data in a UI.  When used within a nib file, at `awakeFromNib`, it will walk the
@@ -20,7 +20,7 @@ put some other backend in place.  Please see the
 [header file](https://github.com/google/google-toolbox-for-mac/blob/master/AppKit/GTMUILocalizer.h)
 for more details on how to use `GTMUILocalizer`.
 
-# `GTMUILocalizerAndLayoutTweaker` #
+## `GTMUILocalizerAndLayoutTweaker` ##
 
 When localizing a UI, it is not uncommon that the UI needs to have some of its
 size/layout adjusted to handle the different string lengths that can result from
@@ -44,7 +44,7 @@ for `GTMUILocalizerAndLayoutTweaker` gives a basic overview of what is possible,
 but this is one of those case where some examples and pictures can greatly help;
 so with further delay...
 
-## Nib Setup ##
+### Nib Setup ###
 
 Add a new `NSObject` to your nib file, and set the class to
 `GTMUILocalizerAndLayoutTweaker`.  Then wire the `localizerOwner_` outlet to the
@@ -59,7 +59,7 @@ where to load its strings for localization.
 _NOTE:_ Do **not** wire up any of the `GTMUILocalizer`'s outlets, see the next
 section for why.
 
-## `awakeFromNib` Work ##
+### `awakeFromNib` Work ###
 
 When the `GTMUILocalizerAndLayoutTweaker` receives `awakeFromNib` it does the
 following, in order:
@@ -78,7 +78,7 @@ in the nib,
 so there is no way to say for sure that the `GTMUILocalizer` will get awoken
 before the `GTMUILocalizerAndLayoutTweaker`.
 
-## `GTMWidthBasedTweaker` ##
+### `GTMWidthBasedTweaker` ###
 
 `GTMWidthBasedTweaker` is a custom `NSView` that causes its children to try and
 size to their content.  Basically, it loops over its children calling
@@ -86,7 +86,7 @@ size to their content.  Basically, it loops over its children calling
 and `autosizingMask` to get them in the right positions.  Base on the size
 changes of its children, it can optional adjust other objects.
 
-### _Example:_ A row of buttons right align to the window ###
+#### _Example:_ A row of buttons right align to the window ####
 
 Create the nib file, and set the titles to be your localization keys:
 
@@ -104,7 +104,7 @@ something like this:
 
 ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_result.png)
 
-### _Example:_ A couple of checkboxes that keep the clickable areas limited to text length ###
+#### _Example:_ A couple of checkboxes that keep the clickable areas limited to text length ####
 
 Create the nib file, and set the titles to be your localization keys:
 
@@ -122,7 +122,7 @@ something like this:
 
 ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_result.png)
 
-### _Example:_ A label and a text field where as the the label grows/shrinks for its text, the text field will move and grow/shrink to consume balance the label ###
+#### _Example:_ A label and a text field where as the the label grows/shrinks for its text, the text field will move and grow/shrink to consume balance the label ####
 
 Create the nib file, and set the title to be your localization key:
 
@@ -141,7 +141,7 @@ runtime, you'll see something like this:
 
 ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_result.png)
 
-### _Example:_ A set of labels and a text fields that stay aligned and the text field balances the label size changes ###
+#### _Example:_ A set of labels and a text fields that stay aligned and the text field balances the label size changes ####
 
 Create the nib file, and set the title to be your localization key:
 
@@ -182,7 +182,7 @@ holding the text fields next to it and makes it grown/shirk as needed.  The
 springs and struts on the text fields within that box are what make them size to
 match.
 
-### _Example:_ A label and a text field where as the the label grows/shrinks for its text, the text field will move and grow/shrink to consume balance the label and a second label under the text field will be kept insync with it ###
+#### _Example:_ A label and a text field where as the the label grows/shrinks for its text, the text field will move and grow/shrink to consume balance the label and a second label under the text field will be kept insync with it ####
 
 Create the nib file, and set the title to be your localization key:
 
@@ -202,7 +202,7 @@ something like this:
 
 ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_result.png)
 
-### _Example:_ A label with a horizontal line that grows/shrinks with the label ###
+#### _Example:_ A label with a horizontal line that grows/shrinks with the label ####
 
 Create the nib file, and set the title to be your localization key:
 
@@ -221,7 +221,7 @@ runtime, you'll see something like this:
 
 ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_result.png)
 
-### _Example:_ A label and a text field, how much the label grows/shrinks, the text field will move over and then the window will resize to match the label width change ###
+#### _Example:_ A label and a text field, how much the label grows/shrinks, the text field will move over and then the window will resize to match the label width change ####
 
 Create the nib file, and set the title to be your localization key:
 
@@ -253,7 +253,7 @@ opposite amount the label changed size.  Then the window size will be adjusted
 by the same amount that the label changed size, putting the text field back at
 the size it was to start with.
 
-### _Example:_ Using more then one `GTMWidthBasedTweaker` ###
+#### _Example:_ Using more then one `GTMWidthBasedTweaker` ####
 
 You can use more then one `GTMWidthBasedTweaker` to handle your layout.  But you
 really can only have one set to use its `viewToResize_` to point at the window.
