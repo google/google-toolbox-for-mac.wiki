@@ -90,62 +90,62 @@ changes of its children, it can optional adjust other objects.
 
 Create the nib file, and set the titles to be your localization keys:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_initial.png)
+![button_row_initial.png](images/UILocalization/button_row_initial.png)
 
 Then select the two buttons and tell Interface Builder to embed the objects into
 a Custom View, and set the class of that view to `GTMWidthBasedTweaker`.  Set
 the struts on the `GTMWidthBasedTweaker` so it is anchored to the bottom and
 right but unanchored to the top and left.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_setup.png) ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_r_b.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_r_b.png)
+![button_row_setup.png](images/UILocalization/button_row_setup.png) ![a_r_b.png](images/UILocalization/a_r_b.png)
 
 Wire in the `GTMUILocalizerAndLayoutTweaker`, and at runtime, you'll see
 something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/button_row_result.png)
+![button_row_result.png](images/UILocalization/button_row_result.png)
 
 #### _Example:_ A couple of checkboxes that keep the clickable areas limited to text length ####
 
 Create the nib file, and set the titles to be your localization keys:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_initial.png)
+![cbox_list_initial.png](images/UILocalization/cbox_list_initial.png)
 
 Then select the checkboxes and tell Interface Builder to embed the objects into
 a Custom View, and set the class of that view to `GTMWidthBasedTweaker`.  Set
 the struts on the `GTMWidthBasedTweaker` so it is anchored to the top and left
 but unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_setup.png) ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![cbox_list_setup.png](images/UILocalization/cbox_list_setup.png) ![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Wire in the `GTMUILocalizerAndLayoutTweaker`, and at runtime, you'll see
 something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/cbox_list_result.png)
+![cbox_list_result.png](images/UILocalization/cbox_list_result.png)
 
 #### _Example:_ A label and a text field where as the the label grows/shrinks for its text, the text field will move and grow/shrink to consume balance the label ####
 
 Create the nib file, and set the title to be your localization key:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_initial.png)
+![label_field_initial.png](images/UILocalization/label_field_initial.png)
 
 Then select the label and tell Interface Builder to embed the object into a
 Custom View, and set the class of that view to `GTMWidthBasedTweaker`.  Set the
 struts on the `GTMWidthBasedTweaker` so it is anchored to the top and left but
 unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_setup.png) ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![label_field_setup.png](images/UILocalization/label_field_setup.png) ![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Now wire the `viewToSlideAndResize_` outlet of the `GTMWidthBasedTweaker` to the
 text field. Lastly, wire in the `GTMUILocalizerAndLayoutTweaker`, and at
 runtime, you'll see something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/label_field_result.png)
+![label_field_result.png](images/UILocalization/label_field_result.png)
 
 #### _Example:_ A set of labels and a text fields that stay aligned and the text field balances the label size changes ####
 
 Create the nib file, and set the title to be your localization key:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_initial.png)
+![labels_fields_initial.png](images/UILocalization/labels_fields_initial.png)
 
 Then select the labels and tell Interface Builder to embed the objects into a
 Custom View, set the class of that view to `GTMWidthBasedTweaker`.  Then select
@@ -153,29 +153,29 @@ the text fields and embed them in a Box.  The box should be made transparent,
 but in the the diagram below we're making it visible so you can see what the
 setup looks like:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_setup.png)
+![labels_fields_setup.png](images/UILocalization/labels_fields_setup.png)
 
 Set the struts on the `GTMWidthBasedTweaker` so it is anchored to the top and
 left but unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Make sure the labels within the `GTMWidthBasedTweaker` are anchored on the right
 but unanchored on the left (so they will line up against the text fields per UI
 guidelines).
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_r_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_r_t.png)
+![a_r_t.png](images/UILocalization/a_r_t.png)
 
 Lastly, text fields within the box are set to be anchored to the top, left and
 right, and have there width adjust with the box they are in.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_r_t_g_w.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_r_t_g_w.png)
+![a_l_r_t_g_w.png](images/UILocalization/a_l_r_t_g_w.png)
 
 Now wire the `viewToSlideAndResize_` outlet of the `GTMWidthBasedTweaker` to the
 box that is enclosing the text fields.  Lastly, wire in the
 `GTMUILocalizerAndLayoutTweaker`, and at runtime, you'll see something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/labels_fields_result.png)
+![labels_fields_result.png](images/UILocalization/labels_fields_result.png)
 
 As the Tweaker grows or shirks based on the localization, it keeps the box
 holding the text fields next to it and makes it grown/shirk as needed.  The
@@ -186,67 +186,67 @@ match.
 
 Create the nib file, and set the title to be your localization key:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_initial.png)
+![with_slide_initial.png](images/UILocalization/with_slide_initial.png)
 
 Then select the label and tell Interface Builder to embed the object into a
 Custom View, and set the class of that view to `GTMWidthBasedTweaker`.  Set the
 struts on the `GTMWidthBasedTweaker` so it is anchored to the top and left but
 unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_setup.png) ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![with_slide_setup.png](images/UILocalization/with_slide_setup.png) ![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Now wire the `viewToSlideAndResize_` outlet of the `GTMWidthBasedTweaker` to the
 text field. Wire the `viewToSlide_` outlet to the label under the text field.
 Lastly, wire in the `GTMUILocalizerAndLayoutTweaker`, and at runtime, you'll see
 something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_slide_result.png)
+![with_slide_result.png](images/UILocalization/with_slide_result.png)
 
 #### _Example:_ A label with a horizontal line that grows/shrinks with the label ####
 
 Create the nib file, and set the title to be your localization key:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_initial.png)
+![with_resize_initial.png](images/UILocalization/with_resize_initial.png)
 
 Then select the label and tell Interface Builder to embed the object into a
 Custom View, and set the class of that view to `GTMWidthBasedTweaker`.  Set the
 struts on the `GTMWidthBasedTweaker` so it is anchored to the top and left but
 unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_setup.png) ![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![with_resize_setup.png](images/UILocalization/with_resize_setup.png) ![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Now wire the `viewToResize_` outlet of the `GTMWidthBasedTweaker` to the
 horizontal line. Lastly, wire in the `GTMUILocalizerAndLayoutTweaker`, and at
 runtime, you'll see something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/with_resize_result.png)
+![with_resize_result.png](images/UILocalization/with_resize_result.png)
 
 #### _Example:_ A label and a text field, how much the label grows/shrinks, the text field will move over and then the window will resize to match the label width change ####
 
 Create the nib file, and set the title to be your localization key:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_initial.png)
+![resize_window_initial.png](images/UILocalization/resize_window_initial.png)
 
 Then select the label and tell Interface Builder to embed the object into a
 Custom View, and set the class of that view to `GTMWidthBasedTweaker`.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_setup.png)
+![resize_window_setup.png](images/UILocalization/resize_window_setup.png)
 
 Set the struts on the `GTMWidthBasedTweaker` so it is anchored to the top and
 left but unanchored to the bottom and right.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_t.png)
+![a_l_t.png](images/UILocalization/a_l_t.png)
 
 Set the struts of the Text Field so it is anchored to the top, left, and right
 and its width with resize with the window.
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_r_t_g_w.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/a_l_r_t_g_w.png)
+![a_l_r_t_g_w.png](images/UILocalization/a_l_r_t_g_w.png)
 
 Now wire the `viewToSlideAndResize_` outlet of the `GTMWidthBasedTweaker` to the
 text field.  Wire the `viewToResize_` outlet to the window.  Lastly, wire in the
 `GTMUILocalizerAndLayoutTweaker`, and at runtime, you'll see something like this:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/resize_window_result.png)
+![resize_window_result.png](images/UILocalization/resize_window_result.png)
 
 This may seem odd, but what happens is the text field will grow/shrink by the
 opposite amount the label changed size.  Then the window size will be adjusted
@@ -261,12 +261,12 @@ But the combine effects can result in things like:
 
 Initial setup:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_initial.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_initial.png)
+![combo_initial.png](images/UILocalization/combo_initial.png)
 
 With the `GTMWidthBasedTweaker`s added:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_setup.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_setup.png)
+![combo_setup.png](images/UILocalization/combo_setup.png)
 
 Resulting in:
 
-![http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_result.png](http://google-toolbox-for-mac.googlecode.com/svn/site/wiki-images/combo_result.png)
+![combo_result.png](images/UILocalization/combo_result.png)
