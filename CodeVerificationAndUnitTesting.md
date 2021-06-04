@@ -52,7 +52,7 @@ into release builds. See GTMNSAppleScript+Handler.m for examples of using
 
 ## GTMTypeCasting ##
 
-[GTMTypeCasting.h](https://github.com/google/google-toolbox-for-mac/blob/master/DebugUtils/GTMTypeCasting.h)
+[GTMTypeCasting.h](https://github.com/google/google-toolbox-for-mac/blob/main/DebugUtils/GTMTypeCasting.h)
 contains some macros for making down-casting safer in Objective C. They are
 loosely based on the same cast types with similar names in C++. A typical usage
 would look like this:
