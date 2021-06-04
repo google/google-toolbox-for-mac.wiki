@@ -17,7 +17,7 @@ UI objects it is wired to, and attempt to localize all strings that start with a
 caret by looking them up in the `.strings` files to get the translations.  You
 can also subclass `GTMUILocalizer` to override how the strings are looked up to
 put some other backend in place.  Please see the
-[header file](https://github.com/google/google-toolbox-for-mac/blob/master/AppKit/GTMUILocalizer.h)
+[header file](https://github.com/google/google-toolbox-for-mac/blob/main/AppKit/GTMUILocalizer.h)
 for more details on how to use `GTMUILocalizer`.
 
 ## `GTMUILocalizerAndLayoutTweaker` ##
@@ -39,7 +39,7 @@ used:
   some more manual tweaking, you can maintain a nib specific to those languages
   in the right `.lproj` subfolder.
 
-The [header file](https://github.com/google/google-toolbox-for-mac/blob/master/AppKit/GTMUILocalizerAndLayoutTweaker.h)
+The [header file](https://github.com/google/google-toolbox-for-mac/blob/main/AppKit/GTMUILocalizerAndLayoutTweaker.h)
 for `GTMUILocalizerAndLayoutTweaker` gives a basic overview of what is possible,
 but this is one of those case where some examples and pictures can greatly help;
 so with further delay...
