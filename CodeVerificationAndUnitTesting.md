@@ -91,14 +91,6 @@ place that this occurs is when getting the `object` from a notification.
 This will help you quickly trap cases where the type of notification object has
 changed.
 
-## RunMacOSUnitTests ##
-
-The unit tests in GTM use an enhanced script for running their unit tests that
-"encourages" unit tests to fail by setting a variety of environment variables
-such as zombies, MallocDebug etc. All unit test targets should use
-RunMacOSUnitTests to run their unit tests as part of their build.  See
-RunMacOSUnitTests.sh for details.
-
 ## Strict Compiler Warning Settings ##
 
 We are slowly but surely tightening down on the warnings settings in GTM. These
